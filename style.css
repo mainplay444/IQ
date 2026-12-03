@@ -1,1 +1,139 @@
+:root {
+  --bg: #f4f2ee;
+  --card: #ffffff;
+  --text: #1f1d1a;
+  --muted: #6b665e;
+  --line: #e2ddd4;
+  --accent: #8a2a1c;
+  --accent-soft: #f3e4e0;
+}
 
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #141311;
+    --card: #1d1b18;
+    --text: #ece8e1;
+    --muted: #a39d93;
+    --line: #2f2c27;
+    --accent: #e0735f;
+    --accent-soft: #3a211b;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+header {
+  border-bottom: 1px solid var(--line);
+  background: var(--card);
+}
+
+.wrap {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+header .wrap {
+  padding-top: 28px;
+  padding-bottom: 20px;
+}
+
+h1 {
+  margin: 0 0 4px;
+  font-size: 1.9rem;
+  letter-spacing: -0.01em;
+}
+
+.sub {
+  margin: 0;
+  color: var(--muted);
+}
+
+nav.langs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 18px;
+}
+
+nav.langs a {
+  padding: 6px 14px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--text);
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+nav.langs a:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+main .wrap {
+  padding-top: 24px;
+  padding-bottom: 48px;
+}
+
+section.lang {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 24px 28px;
+  margin-bottom: 28px;
+}
+
+section.lang > h2 {
+  margin-top: 0;
+  font-size: 1.45rem;
+  color: var(--accent);
+}
+
+h3 {
+  margin: 26px 0 6px;
+  font-size: 1.08rem;
+}
+
+ul { padding-left: 22px; }
+li { margin: 4px 0; }
+
+a { color: var(--accent); }
+
+.note {
+  background: var(--accent-soft);
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin: 16px 0;
+}
+
+.date {
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.top {
+  display: inline-block;
+  margin-top: 18px;
+  font-size: 0.9rem;
+}
+
+footer {
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.88rem;
+  padding: 0 16px 32px;
+}
+
+@media (max-width: 560px) {
+  h1 { font-size: 1.5rem; }
+  section.lang { padding: 18px 16px; }
+}
